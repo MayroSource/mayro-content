@@ -1,6 +1,6 @@
 ---
-fecha: 2026-12-28
-hora: "17:00"        # hora de Lima
+fecha: 2026-12-24
+hora: "10:00"        # hora de Lima
 tipo: reel           # reel | carrusel | post | story
 redes: [instagram, facebook, tiktok]
 aprobado_por: María Ángeles
